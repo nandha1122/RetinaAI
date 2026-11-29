@@ -22,7 +22,8 @@ app = FastAPI(
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173"],
+    allow_origins=[""https://8ceaba3f.retinaai.pages.dev",
+    "http://localhost:5173""],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
