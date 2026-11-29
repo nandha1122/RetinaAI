@@ -7,7 +7,7 @@ import Header from "./components/Header";
 
 // Pages
 import Dashboard from "./pages/Dashboard";
-import NewScan from "./pages/NewScan";
+import NewScan from "./pages/Newscan";
 import ScanHistory from "./pages/ScanHistory";
 
 // Styling
